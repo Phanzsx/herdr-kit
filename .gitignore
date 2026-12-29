@@ -1,0 +1,16 @@
+**/gpui-kit.d.ts
+**/jsconfig.json
+**/__pycache__/
+*.error
+*.bak
+.DS_Store
+.env*
+/data/
+/layouts/.state/
+/settings.json
+/shared.json
+/window.json
+/view.json
+/installed.json
+/*.sock
+/AGENTS*.md
