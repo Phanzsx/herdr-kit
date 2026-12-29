@@ -18,7 +18,7 @@ The layout already includes all four features. For an existing layout, open a pa
 
 ## Review and edit in the right column
 
-Install the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout) for a fixed editor on the far right. Select a changed file in the Git panel to open its diff. Press `E` to edit the working file in the same column and `Esc` to return to the diff. Press `Alt+Z` on Windows or Linux, or `Option+Z` on macOS, to enlarge or restore the view.
+Install the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout) for a fixed editor on the far right. Select a changed file in the Git panel to open its diff. Press `E` to edit the working file below the live diff. Press `Esc` to collapse the editor. From the diff, press `O` to open the full editor. Press `Alt+Z` on Windows or Linux, or `Option+Z` on macOS, to enlarge or restore the view.
 
 ## Get all sources
 
