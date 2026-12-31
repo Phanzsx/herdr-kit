@@ -8,7 +8,7 @@ A workspace and four installable mod packages for [Herdr](https://herdr.dev). Re
 
 | Package | What it adds | Source |
 | --- | --- | --- |
-| [Herdr Pulse](https://github.com/Phanzsx/herdr-pulse-layout) | Full layout with a shared right dock, project panel, provider selector and watchlist | [layouts/herdr-pulse](layouts/herdr-pulse) |
+| [Herdr Pulse](https://github.com/Phanzsx/herdr-pulse-layout) | Full layout with a shared right dock, project panel, Docker controls, provider selector and watchlist | [layouts/herdr-pulse](layouts/herdr-pulse) |
 | [Files](https://github.com/Phanzsx/herdr-files) | Project tree, editor, quick open, search and history | [mods/files](mods/files) |
 | [Git Review](https://github.com/Phanzsx/herdr-git) | Commit graph, patch review, staging and editing | [mods/git](mods/git) |
 | [Providers](https://github.com/Phanzsx/herdr-cc-switch) | Standalone cc-switch chooser | [mods/cc-switch](mods/cc-switch) |
@@ -19,6 +19,10 @@ The layout already includes all four features. For an existing layout, open a pa
 ## Review and edit in the right column
 
 Install the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout) for a fixed editor on the far right. Select a changed file in the Git panel to open its diff. Press `E` to edit the working file below the live diff. Press `Esc` to collapse the editor. From the diff, press `O` to open the full editor. Press `Alt+Z` on Windows or Linux, or `Option+Z` on macOS, to enlarge or restore the view.
+
+## Docker in Herdr Pulse
+
+Press `Alt+Shift+D` to toggle containers and images for the current machine. Open logs, a shell or Inspect from the context menu. You can also manage containers in batches. Confirmed removal uses Docker’s force flag and immediately stops running containers. See the [layout guide](layouts/herdr-pulse/README.md#docker) for requirements and controls.
 
 ## Get all sources
 
