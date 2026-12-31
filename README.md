@@ -22,7 +22,9 @@ Install the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout) 
 
 ## Docker in Herdr Pulse
 
-Press `Alt+Shift+D` to toggle containers and images for the current machine. Open logs, a shell or Inspect from the context menu. You can also manage containers in batches. Confirmed removal uses Docker’s force flag and immediately stops running containers. See the [layout guide](layouts/herdr-pulse/README.md#docker) for requirements and controls.
+The [Docker mod](https://github.com/Phanzsx/herdr-pulse-layout/tree/main/mods/docker) ships inside the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout). See the [Docker preview](https://github.com/Phanzsx/herdr-pulse-layout/blob/main/preview.png) and [build brief](https://github.com/Phanzsx/herdr-pulse-layout/blob/main/RECIPE.md).
+
+Press `Alt+Shift+D` to toggle containers and images for the current machine. Open logs, a shell or Inspect from the context menu. You can also manage containers in batches. Confirmed removal uses Docker’s force flag and immediately stops running containers. See the [layout guide](https://github.com/Phanzsx/herdr-pulse-layout#docker) for requirements and controls.
 
 ## Get all sources
 
