@@ -30,4 +30,4 @@ From your Herdr home, run `herdr-app check mods/NAME` for each included mod, sub
 
 ## License
 
-Original contributions by Phanzsx are covered by the [MIT License](../../LICENSE). Upstream work keeps its own terms. See [NOTICE](../../layouts/herdr-pulse/NOTICE) and [LICENSES](LICENSES). Includes [Pulse](https://github.com/fatwang2/Pulse) by fatwang2 under MIT.
+Original contributions by Phanzsx are covered by the [MIT License](../../LICENSE). Upstream work keeps its own terms. See [NOTICE](../../layouts/herdr-pulse/NOTICE) and [Pulse license](../../layouts/herdr-pulse/LICENSES/Pulse-MIT.txt). Includes [Pulse](https://github.com/fatwang2/Pulse) by fatwang2 under MIT.
