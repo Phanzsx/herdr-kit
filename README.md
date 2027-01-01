@@ -1,45 +1,42 @@
 # Herdr Kit
 
-A workspace and four installable mod packages for [Herdr](https://herdr.dev). Review a change, edit its working file and return to the patch without moving your terminal panes.
+The single public release repository for Herdr layouts and mods. It contains the complete Herdr Pulse layout, its Docker integration and every reusable mod used by the layout. Each module keeps its source, build brief, README and preview image here.
 
 ![Herdr Pulse with a sample project and simulated prices](workspace.png)
 
-## Choose a package
+## Packages
 
-| Package | What it adds | Source |
+| Package | What it adds | Files and preview |
 | --- | --- | --- |
-| [Herdr Pulse](https://github.com/Phanzsx/herdr-pulse-layout) | Full layout with a shared right dock, project panel, Docker controls, provider selector and watchlist | [layouts/herdr-pulse](layouts/herdr-pulse) |
-| [Files](https://github.com/Phanzsx/herdr-files) | Project tree, editor, quick open, search and history | [mods/files](mods/files) |
-| [Git Review](https://github.com/Phanzsx/herdr-git) | Commit graph, patch review, staging and editing | [mods/git](mods/git) |
-| [Providers](https://github.com/Phanzsx/herdr-cc-switch) | Standalone cc-switch chooser | [mods/cc-switch](mods/cc-switch) |
-| [Pulse Watchlist](https://github.com/Phanzsx/herdr-pulse) | Quotes, charts and slower background refresh | [mods/pulse](mods/pulse) |
+| Herdr Pulse layout | Shared right dock, project panel, Docker controls, provider selector and watchlist | [layout](layouts/herdr-pulse) · [preview](layouts/herdr-pulse/preview.png) |
+| Docker | Current-machine containers and images, logs, shell, Inspect and batch actions | [mod](mods/docker) · [preview](mods/docker/preview.png) |
+| Files | Project tree, editor, quick open, search and history | [modules](mods/file-explorer) [editor](mods/file-editor) · [preview](mods/file-explorer/preview.png) |
+| Git Review | Commit graph, patch review, staging and editing | [panel](mods/git-panel) [diff](mods/git-diff) · [preview](mods/git-panel/preview.png) |
+| Providers | cc-switch provider chooser | [mod](mods/cc-switch) · [preview](mods/cc-switch/preview.png) |
+| Pulse Watchlist | Stock and crypto quotes, charts and background refresh | [mod](mods/pulse) · [preview](mods/pulse/preview.png) |
 
-The layout already includes all four features. For an existing layout, open a package above and follow its setup notes. Files and Git Review share an editor, a diff viewer and a panel controller. Install matching copies only once. Each linked repository contains a build brief, a screenshot and the files used by Herdr.
+The Herdr Pulse layout already includes the Docker, Files, Git Review, Providers and Pulse features. The remaining modules provide the shared editor, routing, project search, pane header and panel controller. Use the layout package for the complete experience so that shared editor and panel state is configured once.
 
 ## Review and edit in the right column
 
-Install the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout) for a fixed editor on the far right. Select a changed file in the Git panel to open its diff. Press `E` to edit the working file below the live diff. Press `Esc` to collapse the editor. From the diff, press `O` to open the full editor. Press `Alt+Z` on Windows or Linux, or `Option+Z` on macOS, to enlarge or restore the view.
+Select a changed file in the Git panel to open its diff. Press `E` to edit the working file below the live diff. Press `Esc` to collapse the editor. From the diff, press `O` to open the full editor. Press `Alt+Z` on Windows or Linux, or `Option+Z` on macOS, to enlarge or restore the view.
 
 ## Docker in Herdr Pulse
 
-The [Docker mod](https://github.com/Phanzsx/herdr-pulse-layout/tree/main/mods/docker) ships inside the [Herdr Pulse layout](https://github.com/Phanzsx/herdr-pulse-layout). See the [Docker preview](https://github.com/Phanzsx/herdr-pulse-layout/blob/main/preview.png) and [build brief](https://github.com/Phanzsx/herdr-pulse-layout/blob/main/RECIPE.md).
+The [Docker mod](mods/docker) is included in the [Herdr Pulse layout](layouts/herdr-pulse). Press `Alt+Shift+D` to toggle containers and images for the current machine. Open logs, a shell or Inspect from the context menu. Batch start, stop, restart and force-remove containers after a fresh target check. The [Docker README](mods/docker/README.md) and [Docker recipe](mods/docker/RECIPE.md) describe its behavior and dependencies.
 
-Press `Alt+Shift+D` to toggle containers and images for the current machine. Open logs, a shell or Inspect from the context menu. You can also manage containers in batches. Confirmed removal uses Docker’s force flag and immediately stops running containers. See the [layout guide](https://github.com/Phanzsx/herdr-pulse-layout#docker) for requirements and controls.
-
-## Get all sources
+## Get the release
 
 ```sh
-git clone --recurse-submodules https://github.com/Phanzsx/herdr-kit.git
+git clone https://github.com/Phanzsx/herdr-kit.git
 cd herdr-kit
 ```
 
-For an existing checkout run `git submodule update --init --recursive`. The GitHub ZIP of this index omits submodule contents. Download an individual repository for a standalone archive. Keep the checkout separate from the live Herdr configuration.
+This repository is self-contained. It has no Git submodules and the GitHub ZIP includes the layout, mods, documentation and screenshots. Keep the checkout separate from the live Herdr configuration.
 
-## Before installing
+Read the layout and module installation notes and their `RECIPE.md` files before installing. Back up your configuration and test in a separate Herdr home. Merge shortcuts for your operating system and keep existing bindings where they conflict.
 
-Read each package’s installation notes and `RECIPE.md`, then inspect its code. Back up your configuration and test in a separate Herdr home. Merge the shortcuts for your operating system and keep your existing bindings where they conflict.
-
-The tools can edit files and Git state. The optional commit writer can send repository content to a model provider. Pulse sends symbols to market services. Providers invokes the local CLI and changes the provider for new sessions. The images use a demonstration project, sample providers and simulated market data.
+The tools can edit files and Git state. The optional commit writer can send diffs, untracked content and commit history to a model provider. Providers runs the local cc-switch CLI and can change the configuration for new sessions. Pulse requests prices from Tencent, Eastmoney and Binance. Docker reads metadata from the active Docker machine and can run commands, open interactive shells and force-remove resources. The preview images use demonstration projects, simulated terminal output, quotes and Docker rows.
 
 Tested on Windows with WSL and Linux under WSLg. The macOS bindings and platform branches are experimental. No native Mac test has been performed.
 

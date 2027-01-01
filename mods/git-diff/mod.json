@@ -1,0 +1,22 @@
+{
+  "place": "none",
+  "title": "Diff",
+  "focusable": true,
+  "palette": [
+    {
+      "title": "Git Diff: Toggle Line Wrap",
+      "command": "git-diff.wrap",
+      "words": "wrap long lines diff"
+    },
+    {
+      "title": "Git Diff: Save File",
+      "command": "git-diff.save",
+      "words": "save write edit"
+    },
+    {
+      "title": "Git Diff: Toggle Edit Area",
+      "command": "git-diff.edit",
+      "words": "edit editor live"
+    }
+  ]
+}

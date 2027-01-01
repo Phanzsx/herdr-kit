@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "title": "Providers",
+  "palette": [
+    { "title": "Providers: Refresh", "command": "cc-switch.refresh", "words": "cc-switch provider model switch" }
+  ]
+}

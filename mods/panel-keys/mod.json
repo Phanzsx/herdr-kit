@@ -1,0 +1,11 @@
+{
+  "place": "none",
+  "title": "Panel Keys",
+  "palette": [
+    { "title": "Toggle Files", "command": "panel-keys.files", "group": "Panels" },
+    { "title": "Toggle Changes", "command": "panel-keys.changes", "group": "Panels" },
+    { "title": "Toggle Docker", "command": "panel-keys.toggle-docker", "group": "Panels" },
+    { "title": "Open Docker", "command": "panel-keys.open-docker", "group": "Panels" },
+    { "title": "Close Docker", "command": "panel-keys.close-docker", "group": "Panels" }
+  ]
+}

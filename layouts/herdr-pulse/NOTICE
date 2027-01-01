@@ -1,0 +1,13 @@
+Original contributions by Phanzsx, copyright 2026, are available under the MIT License in LICENSE. Upstream work retains the following terms.
+
+Herdr Power Tools, copyright 2026 Stefano Ginella. https://github.com/stefanoginella/herdr-powertools
+Apache-2.0. See LICENSES/Power-Tools-Apache-2.0.txt and LICENSES/Power-Tools-NOTICE.txt. The original notice describes the full upstream distribution. This package contains only a selection of its components.
+
+Herdr (https://herdr.dev), Apache-2.0. See LICENSES/Herdr-Apache-2.0.txt. This distribution adapts Herdr and Power Tools components for panel routing, per-tab editing, keyboard shortcuts and OS compatibility. The layout, where included, derives from main 0.1.12.
+
+Material Icon Theme 5.40.0 by Material Extensions (MIT). See mods/file-explorer/icons/LICENSE. https://github.com/material-extensions/vscode-material-icon-theme
+
+Pulse, copyright 2026 fatwang2, MIT. https://github.com/fatwang2/Pulse
+See LICENSES/Pulse-MIT.txt. This adaptation changes quote acquisition and refresh scheduling.
+
+File tree chevrons by Lucide and Feather contributors. See LICENSES/Lucide.txt for ISC and MIT terms. https://github.com/lucide-icons/lucide
