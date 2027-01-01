@@ -32,4 +32,4 @@ From your Herdr home, run `herdr-app check mods/NAME` for each included mod, sub
 
 ## License
 
-Original contributions by Phanzsx are covered by the [MIT License](LICENSE).
+Original contributions by Phanzsx are covered by the [MIT License](../../LICENSE).
